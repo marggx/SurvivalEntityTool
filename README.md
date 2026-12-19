@@ -33,8 +33,14 @@ Suggestions, ideas, and feedback are welcome.
 
 # Socials
 
-### X: [@MarggxDev](https://x.com/MarggxDev)
+### X: [@MarggxDev](https://l.marggx.dev/x)
 
-### Discord: [Marggx](https://discord.gg/rNZvMSb7eQ)
+### Discord: [Marggx](https://l.marggx.dev/discord)
+
+### Reddit: [Marggx](https://l.marggx.dev/reddit)
+
+### YouTube: [Marggx](https://l.marggx.dev/yt)
+
+### Patreon: [Marggx](https://l.marggx.dev/patreon)
 
 ---
