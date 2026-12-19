@@ -100,7 +100,7 @@ public class Inventory {
         if (blockType == null || blockType.getId().toLowerCase(Locale.ROOT).contains("trash")) return false;
         var playerRef = ref.getStore().getComponent(ref, PlayerRef.getComponentType());
         var interactionManager = new InteractionManager(playerRef, new InteractionSimulationHandler());
-        var event = new UseBlockEvent.Pre(InteractionType.Use, InteractionContext.forProxyEntity(interactionManager, ref, ref, ref.getStore()), new Vector3i(x, y, z), blockType);
+        var event = new UseBlockEvent.Pre(world.getChunkStore(), InteractionType.Use, InteractionContext.forProxyEntity(interactionManager, ref, ref, ref.getStore()), new Vector3i(x, y, z), blockType);
         ref.getStore().invoke(ref, event);
         return !event.isCancelled();
     }
